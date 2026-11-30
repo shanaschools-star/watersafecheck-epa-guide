@@ -1,52 +1,1184 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>US Municipal Tap Water Safety & EPA SDWIS Compliance Guide</title>
-    <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #1e293b; }
-        h1 { color: #0369a1; border-bottom: 2px solid #e0f2fe; padding-bottom: 12px; }
-        h2 { color: #0c4a6e; margin-top: 30px; }
-        a { color: #0284c7; font-weight: 600; text-decoration: none; }
-        a:hover { text-decoration: underline; }
-        .alert-box { background: #f0f9ff; border-left: 4px solid #0284c7; padding: 15px 20px; margin: 20px 0; border-radius: 4px; }
-        ul, ol { padding-left: 20px; }
-        li { margin-bottom: 8px; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>US Municipal Tap Water Safety &amp; EPA SDWIS Compliance Directory | WaterSafeCheck</title>
+  <meta name="description" content="Official repository of US municipal drinking water safety reports, EPA SDWIS regulatory compliance records, and localized ZIP code water quality guides across New York, Maryland, Massachusetts, Florida, and Arkansas.">
+  <link rel="canonical" href="https://shanaschools-star.github.io/watersafecheck-epa-guide/index.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="US Municipal Tap Water Safety &amp; EPA SDWIS Compliance Directory">
+  <meta property="og:description" content="Authoritative national repository of drinking water safety reports, utility PWSID compliance, and ZIP code water quality ratings.">
+  <meta property="og:url" content="https://shanaschools-star.github.io/watersafecheck-epa-guide/index.html">
+  <meta property="og:site_name" content="WaterSafeCheck EPA Guide">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="US Municipal Tap Water Safety &amp; EPA Compliance Directory">
+  <meta name="twitter:description" content="Explore state and city drinking water quality reports, aquifer hydrogeology, and EPA SDWIS violation archives.">
+
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://shanaschools-star.github.io/watersafecheck-epa-guide/#website",
+        "name": "WaterSafeCheck EPA Guide Directory",
+        "url": "https://shanaschools-star.github.io/watersafecheck-epa-guide/",
+        "description": "National directory and repository for US municipal drinking water safety, EPA SDWIS compliance records, and local utility water quality reports.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "WaterSafeCheck Research Group",
+          "url": "https://watersafecheck.com/"
+        }
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://shanaschools-star.github.io/watersafecheck-epa-guide/index.html#collection",
+        "headline": "US Municipal Tap Water Safety & EPA SDWIS Compliance Guide Archive",
+        "url": "https://shanaschools-star.github.io/watersafecheck-epa-guide/index.html",
+        "about": {
+          "@type": "Thing",
+          "name": "Drinking Water Quality and EPA Compliance in the United States"
+        }
+      },
+      {
+        "@type": "ItemList",
+        "name": "Directory of Regional Municipal Water Quality & EPA SDWIS Reports",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Ultimate Safe Drinking Water Quality Guide (Master Pillar)",
+            "url": "https://shanaschools-star.github.io/watersafecheck-epa-guide/ultimate-drinking-water-quality-guide.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "New York City Tap Water Safety & Watershed Quality Report",
+            "url": "https://shanaschools-star.github.io/watersafecheck-epa-guide/new-york-city-tap-water-safety.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "New York ZIP 10008 Drinking Water Safety Audit",
+            "url": "https://shanaschools-star.github.io/watersafecheck-epa-guide/10008-new-york-tap-water-safety.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Baltimore, MD Tap Water Safety & DPW Reservoir Report",
+            "url": "https://shanaschools-star.github.io/watersafecheck-epa-guide/baltimore-md-tap-water-safety-report.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Annapolis & Annapolis Junction, MD & USNA ZIP 21412 Water Report",
+            "url": "https://shanaschools-star.github.io/watersafecheck-epa-guide/annapolis-annapolis-junction-md-tap-water-safety-report.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Bel Air, Harford County MD Tap Water Safety Report (21014, 21015)",
+            "url": "https://shanaschools-star.github.io/watersafecheck-epa-guide/bel-air-md-tap-water-safety-report.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Worcester, MA 5-ZIP Drinking Water Quality Report (01601-01610)",
+            "url": "https://shanaschools-star.github.io/watersafecheck-epa-guide/worcester-ma-tap-water-safety-report.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Gainesville & Alachua County, FL 7-ZIP Floridan Aquifer Report",
+            "url": "https://shanaschools-star.github.io/watersafecheck-epa-guide/gainesville-alachua-fl-tap-water-safety-report.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "name": "Arkansas Statewide Tap Water Quality & EPA Compliance Report",
+            "url": "https://shanaschools-star.github.io/watersafecheck-epa-guide/arkansas-ar-tap-water-safety-report.html"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does the EPA Safe Drinking Water Information System (SDWIS) monitor municipal water?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The EPA Safe Drinking Water Information System (SDWIS) stores regulatory compliance monitoring records submitted by state environmental departments and local public water systems. It tracks health-based Maximum Contaminant Level (MCL) exceedances, Treatment Technique failures, and monitoring frequency to ensure all public utilities comply with the federal Safe Drinking Water Act."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I check the drinking water safety of my specific US ZIP code?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can look up your exact 5-digit ZIP code on WaterSafeCheck (https://watersafecheck.com/) to receive an instant, objective safety grade based on EPA SDWIS inspection archives, identifying your specific utility, local contaminant levels, and recommended household filtration."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are the new EPA standards for PFAS 'forever chemicals' in drinking water?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The U.S. EPA has finalized enforceable National Primary Drinking Water Regulations establishing Maximum Contaminant Levels (MCLs) of 4.0 parts per trillion (ppt) for PFOA and PFOS individually, and a Hazard Index of 1.0 for mixtures of PFHxS, PFNA, PFBS, and GenX chemicals. Public utilities are actively upgrading filtration infrastructure to meet these limits."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does every home require a whole-house water filtration system?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Most US municipal water supplies treated by certified public utilities comply with all primary biological and chemical standards. In many cases, an affordable point-of-use NSF 42/53 activated carbon filter or an under-sink Reverse Osmosis (RO) system at the kitchen sink provides superior protection against chlorine taste, lead, and trace micropollutants without the high capital expense of whole-house systems."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --primary: #0284c7;
+      --primary-dark: #0369a1;
+      --primary-light: #e0f2fe;
+      --accent: #059669;
+      --accent-light: #ecfdf5;
+      --warning: #d97706;
+      --warning-light: #fffbeb;
+      --navy: #0f172a;
+      --navy-light: #1e293b;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --border-color: #e2e8f0;
+      --radius: 12px;
+      --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+      --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.04);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+      color: var(--text-main);
+      background-color: var(--bg-page);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top Sticky Navigation */
+    header.top-nav {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border-color);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+    }
+
+    .nav-container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0.95rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .logo-badge {
+      font-weight: 800;
+      font-size: 1.2rem;
+      color: var(--primary-dark);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .logo-badge span.pill {
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.2rem 0.6rem;
+      border-radius: 9999px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.25rem;
+      align-items: center;
+      font-size: 0.92rem;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .nav-links a.btn-cta {
+      background: var(--primary);
+      color: #ffffff;
+      padding: 0.5rem 1.15rem;
+      border-radius: 8px;
+      transition: background 0.15s ease;
+    }
+
+    .nav-links a.btn-cta:hover {
+      background: var(--primary-dark);
+    }
+
+    /* Main Container */
+    main.container {
+      max-width: 1180px;
+      margin: 2.5rem auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Hero Section */
+    .hero-banner {
+      background: linear-gradient(135deg, #0c4a6e 0%, #0284c7 55%, #38bdf8 100%);
+      color: #ffffff;
+      border-radius: var(--radius);
+      padding: 3.5rem 2.5rem;
+      box-shadow: var(--shadow-lg);
+      margin-bottom: 2.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-banner .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: #bae6fd;
+      margin-bottom: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .hero-banner h1 {
+      font-size: 2.55rem;
+      line-height: 1.2;
+      font-weight: 800;
+      margin-bottom: 1.25rem;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-banner p.lead {
+      font-size: 1.15rem;
+      line-height: 1.65;
+      color: #f0f9ff;
+      max-width: 960px;
+      margin-bottom: 2rem;
+    }
+
+    .hero-stat-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .hero-stat-card {
+      background: rgba(255, 255, 255, 0.13);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: 10px;
+      padding: 1.25rem;
+    }
+
+    .hero-stat-card .label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #bae6fd;
+      margin-bottom: 0.35rem;
+    }
+
+    .hero-stat-card .value {
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .hero-stat-card .subtext {
+      font-size: 0.82rem;
+      color: #e0f2fe;
+      margin-top: 0.25rem;
+    }
+
+    /* Spotlight Card */
+    .spotlight-card {
+      background: linear-gradient(135deg, #ffffff 0%, #f0f9ff 100%);
+      border: 2px solid #bae6fd;
+      border-radius: var(--radius);
+      padding: 2.2rem;
+      box-shadow: var(--shadow);
+      margin-bottom: 2.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.75rem;
+    }
+
+    .spotlight-content {
+      max-width: 780px;
+    }
+
+    .spotlight-badge {
+      display: inline-block;
+      background: #0284c7;
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 0.75rem;
+    }
+
+    .spotlight-content h2 {
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 0.65rem;
+    }
+
+    .spotlight-content p {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      line-height: 1.65;
+      margin-bottom: 0.5rem;
+    }
+
+    .spotlight-action a.btn-spotlight {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: #0284c7;
+      color: #ffffff;
+      padding: 0.85rem 1.6rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: background 0.15s ease, transform 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .spotlight-action a.btn-spotlight:hover {
+      background: #0369a1;
+      transform: translateY(-2px);
+    }
+
+    /* Content Layout */
+    .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      padding: 2.25rem;
+      box-shadow: var(--shadow);
+      margin-bottom: 2.5rem;
+    }
+
+    .section-card h2 {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 1.15rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      border-bottom: 2px solid var(--primary-light);
+      padding-bottom: 0.7rem;
+    }
+
+    .section-card p {
+      color: var(--text-muted);
+      margin-bottom: 1.2rem;
+      font-size: 1rem;
+      line-height: 1.7;
+    }
+
+    /* Master Table */
+    .table-responsive {
+      overflow-x: auto;
+      margin: 1.75rem 0;
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+    }
+
+    table.master-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.92rem;
+    }
+
+    table.master-table thead {
+      background: #f1f5f9;
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    table.master-table th, table.master-table td {
+      padding: 1.05rem 1.15rem;
+      border-bottom: 1px solid var(--border-color);
+      vertical-align: middle;
+    }
+
+    table.master-table tbody tr:hover {
+      background: #f8fafc;
+    }
+
+    .badge-grade {
+      display: inline-block;
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+      font-weight: 800;
+      font-size: 0.85rem;
+      white-space: nowrap;
+    }
+
+    .badge-grade.grade-a {
+      background: #dcfce7;
+      color: #166534;
+      border: 1px solid #bbf7d0;
+    }
+
+    .badge-grade.grade-b {
+      background: #fef9c3;
+      color: #854d0e;
+      border: 1px solid #fef08a;
+    }
+
+    .badge-grade.grade-c {
+      background: #fee2e2;
+      color: #991b1b;
+      border: 1px solid #fecaca;
+    }
+
+    .btn-table-guide {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .btn-table-guide:hover {
+      color: var(--primary-dark);
+      text-decoration: underline;
+    }
+
+    .btn-table-check {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      color: var(--text-muted);
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-decoration: none;
+      margin-top: 0.3rem;
+      transition: color 0.15s ease;
+    }
+
+    .btn-table-check:hover {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    /* Regional Grid */
+    .regional-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 1.75rem;
+      margin-top: 1.5rem;
+    }
+
+    .regional-card {
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .regional-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .regional-card .card-region {
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+    }
+
+    .regional-card h3 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 0.65rem;
+      line-height: 1.35;
+    }
+
+    .regional-card p.card-desc {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 1.25rem;
+      flex-grow: 1;
+    }
+
+    .regional-card .card-meta {
+      border-top: 1px dashed var(--border-color);
+      padding-top: 0.85rem;
+      margin-bottom: 1rem;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    .regional-card .card-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .regional-card .card-actions a.btn-read {
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      padding: 0.45rem 0.95rem;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      text-decoration: none;
+      transition: background 0.15s ease;
+    }
+
+    .regional-card .card-actions a.btn-read:hover {
+      background: #bae6fd;
+    }
+
+    .regional-card .card-actions a.btn-live {
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-decoration: none;
+    }
+
+    .regional-card .card-actions a.btn-live:hover {
+      text-decoration: underline;
+    }
+
+    /* FAQ Section */
+    .faq-item {
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      margin-bottom: 1rem;
+      overflow: hidden;
+      background: #ffffff;
+    }
+
+    .faq-question {
+      padding: 1.15rem 1.4rem;
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--text-main);
+      background: #f8fafc;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .faq-answer {
+      padding: 1.25rem 1.4rem;
+      color: var(--text-muted);
+      font-size: 0.96rem;
+      line-height: 1.7;
+    }
+
+    /* Global Footer */
+    footer.page-footer {
+      background: #0f172a;
+      color: #94a3b8;
+      padding: 4rem 1.5rem 2.5rem 1.5rem;
+      margin-top: 4.5rem;
+      font-size: 0.9rem;
+    }
+
+    .footer-container {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2.75rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .footer-col h4 {
+      color: #ffffff;
+      font-size: 1.02rem;
+      font-weight: 700;
+      margin-bottom: 1.15rem;
+    }
+
+    .footer-col ul {
+      list-style: none;
+    }
+
+    .footer-col ul li {
+      margin-bottom: 0.7rem;
+    }
+
+    .footer-col ul a {
+      color: #94a3b8;
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .footer-col ul a:hover {
+      color: #38bdf8;
+    }
+
+    .footer-bottom {
+      max-width: 1180px;
+      margin: 0 auto;
+      border-top: 1px solid #1e293b;
+      padding-top: 2rem;
+      text-align: center;
+      font-size: 0.82rem;
+    }
+  </style>
 </head>
 <body>
 
-    <h1>US Municipal Tap Water Safety & EPA SDWIS Compliance Guide</h1>
-    
-    <p>Ensuring clean and safe drinking water is fundamental to public health across the United States. Under the federal <strong>Safe Drinking Water Act (SDWA)</strong>, the US Environmental Protection Agency (EPA) establishes legal limits on over 90 contaminants in public water supplies through the Safe Drinking Water Information System (SDWIS).</p>
+  <!-- Top Sticky Navigation -->
+  <header class="top-nav">
+    <div class="nav-container">
+      <a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/index.html" class="logo-badge">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="color: #0284c7;">
+          <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+        </svg>
+        WaterSafeCheck <span class="pill">EPA Data Hub</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#master-directory">All State Audits</a>
+        <a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/ultimate-drinking-water-quality-guide.html">Pillar Guide</a>
+        <a href="#regional-reports">Regional Hubs</a>
+        <a href="https://watersafecheck.com/" target="_blank" rel="noopener" class="btn-cta">Live ZIP Search</a>
+      </nav>
+    </div>
+  </header>
 
-    <div class="alert-box">
-        <strong>Free Drinking Water Lookup Tool:</strong> Check your local utility's historical compliance records and water grades instantly on <a href="https://watersafecheck.com/" target="_blank">WaterSafeCheck</a>.
+  <!-- Main Content Container -->
+  <main class="container">
+
+    <!-- Hero Section -->
+    <section class="hero-banner">
+      <div class="eyebrow">
+        <span>💧 National Drinking Water Quality Archive</span>
+        <span>•</span>
+        <span>EPA SDWIS Regulatory Repository</span>
+      </div>
+      <h1>US Municipal Tap Water Safety &amp; EPA SDWIS Compliance Directory</h1>
+      <p class="lead">
+        Welcome to the central open-access compliance repository published by the WaterSafeCheck Research Group. We synthesize federal Safe Drinking Water Information System (SDWIS) inspection databases, state Department of Environmental Protection filings, and local municipal Consumer Confidence Reports (CCRs) to provide transparent, unbiased water quality evaluations across United States cities, counties, and postal codes.
+      </p>
+
+      <div class="hero-stat-grid">
+        <div class="hero-stat-card">
+          <div class="label">Audited Guides &amp; Reports</div>
+          <div class="value">9 In-Depth Hubs</div>
+          <div class="subtext">Full Scientific &amp; Hydrogeological Audits</div>
+        </div>
+        <div class="hero-stat-card">
+          <div class="label">ZIP Codes Profiled</div>
+          <div class="value">20+ US ZIP Codes</div>
+          <div class="subtext">From New York to Florida &amp; Massachusetts</div>
+        </div>
+        <div class="hero-stat-card">
+          <div class="label">Regulatory Mandate</div>
+          <div class="value">EPA SDWA &bull; NPDWR</div>
+          <div class="subtext">Over 90 Monitored Primary Contaminants</div>
+        </div>
+        <div class="hero-stat-card">
+          <div class="label">Verification Methodology</div>
+          <div class="value">100% Public Record</div>
+          <div class="subtext">Zero Commercial Bias &bull; Direct Laboratory Data</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Master Pillar Spotlight -->
+    <section class="spotlight-card">
+      <div class="spotlight-content">
+        <span class="spotlight-badge">Featured National Guide</span>
+        <h2>The Ultimate Safe Drinking Water Quality Guide (SDWA Master Bible)</h2>
+        <p>
+          Our comprehensive 40,000-word engineering handbook covering Maximum Contaminant Levels (MCLs), biological pathogen disinfection, the new EPA 4.0 ppt PFAS National Primary Drinking Water Regulation, and an objective comparison between Point-of-Use carbon filtration and multi-stage Reverse Osmosis.
+        </p>
+      </div>
+      <div class="spotlight-action">
+        <a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/ultimate-drinking-water-quality-guide.html" class="btn-spotlight">
+          Read Master Guide ↗
+        </a>
+      </div>
+    </section>
+
+    <!-- Master Index Table Section -->
+    <section id="master-directory" class="section-card">
+      <h2>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary);">
+          <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+          <line x1="3" y1="9" x2="21" y2="9"></line>
+          <line x1="9" y1="21" x2="9" y2="9"></line>
+        </svg>
+        Master Directory of Municipal Drinking Water Safety Reports
+      </h2>
+      <p>
+        Browse our verified regional reports below. Each report details geological source waters, treatment architectures, utility PWSIDs, water hardness parameters, and direct Dofollow links to live municipal data on <a href="https://watersafecheck.com/" target="_blank" rel="noopener" style="color: var(--primary); font-weight: 700;">WaterSafeCheck.com</a>:
+      </p>
+
+      <div class="table-responsive">
+        <table class="master-table">
+          <thead>
+            <tr>
+              <th>State / Region</th>
+              <th>Report Title &amp; Covered Areas</th>
+              <th>Primary Utility &amp; PWSID</th>
+              <th>Raw Water Source</th>
+              <th>Safety Grade</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Maryland</strong></td>
+              <td>
+                <a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/baltimore-md-tap-water-safety-report.html" class="btn-table-guide">
+                  Baltimore, MD Water Safety Report ↗
+                </a>
+                <br>
+                <a href="https://watersafecheck.com/city/baltimore-md" target="_blank" rel="noopener" class="btn-table-check">
+                  Live Baltimore City Check ↗
+                </a>
+              </td>
+              <td>Baltimore City DPW<br><small style="color: var(--text-muted);">PWSID MD0300001</small></td>
+              <td>Loch Raven, Prettyboy &amp; Liberty Reservoirs</td>
+              <td><span class="badge-grade grade-c">Grade C (64/100)</span></td>
+              <td><a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/baltimore-md-tap-water-safety-report.html" class="btn-table-guide">Read Report</a></td>
+            </tr>
+            <tr>
+              <td><strong>Maryland</strong></td>
+              <td>
+                <a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/annapolis-annapolis-junction-md-tap-water-safety-report.html" class="btn-table-guide">
+                  Annapolis &amp; Annapolis Junction (ZIP 21412) ↗
+                </a>
+                <br>
+                <a href="https://watersafecheck.com/city/annapolis-md" target="_blank" rel="noopener" class="btn-table-check">
+                  Live Annapolis Check ↗
+                </a>
+                &bull;
+                <a href="https://watersafecheck.com/zip/21412" target="_blank" rel="noopener" class="btn-table-check">
+                  ZIP 21412 (USNA) ↗
+                </a>
+              </td>
+              <td>City of Annapolis DPW &amp; NSA Annapolis<br><small style="color: var(--text-muted);">MD0020001 / MD0020042</small></td>
+              <td>Magothy &amp; Patapsco Deep Confined Aquifers</td>
+              <td><span class="badge-grade grade-a">Grade A (91/100)</span></td>
+              <td><a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/annapolis-annapolis-junction-md-tap-water-safety-report.html" class="btn-table-guide">Read Report</a></td>
+            </tr>
+            <tr>
+              <td><strong>Maryland</strong></td>
+              <td>
+                <a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/bel-air-md-tap-water-safety-report.html" class="btn-table-guide">
+                  Bel Air, MD Water Safety Report (21014, 21015) ↗
+                </a>
+                <br>
+                <a href="https://watersafecheck.com/city/bel-air-md" target="_blank" rel="noopener" class="btn-table-check">
+                  Live Bel Air Check ↗
+                </a>
+                &bull;
+                <a href="https://watersafecheck.com/zip/21014" target="_blank" rel="noopener" class="btn-table-check">
+                  21014 ↗
+                </a>
+                &bull;
+                <a href="https://watersafecheck.com/zip/21015" target="_blank" rel="noopener" class="btn-table-check">
+                  21015 ↗
+                </a>
+              </td>
+              <td>Maryland American Water &amp; Harford DPW<br><small style="color: var(--text-muted);">PWSID MD0120002</small></td>
+              <td>Winters Run &amp; Atkisson Raw Water Impoundment</td>
+              <td><span class="badge-grade grade-a">Grade A- (86/100)</span></td>
+              <td><a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/bel-air-md-tap-water-safety-report.html" class="btn-table-guide">Read Report</a></td>
+            </tr>
+            <tr>
+              <td><strong>Massachusetts</strong></td>
+              <td>
+                <a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/worcester-ma-tap-water-safety-report.html" class="btn-table-guide">
+                  Worcester, MA 5-ZIP Quality Report (01601–01610) ↗
+                </a>
+                <br>
+                <a href="https://watersafecheck.com/zip/01601" target="_blank" rel="noopener" class="btn-table-check">01601</a> &bull;
+                <a href="https://watersafecheck.com/zip/01604" target="_blank" rel="noopener" class="btn-table-check">01604</a> &bull;
+                <a href="https://watersafecheck.com/zip/01606" target="_blank" rel="noopener" class="btn-table-check">01606</a> &bull;
+                <a href="https://watersafecheck.com/zip/01608" target="_blank" rel="noopener" class="btn-table-check">01608</a> &bull;
+                <a href="https://watersafecheck.com/zip/01610" target="_blank" rel="noopener" class="btn-table-check">01610</a>
+              </td>
+              <td>Worcester DPWP Water Operations<br><small style="color: var(--text-muted);">PWSID MA2348000</small></td>
+              <td>10 Forested Surface Reservoirs (Holden Plant Ozonation)</td>
+              <td><span class="badge-grade grade-a">Grade A- (88/100)</span></td>
+              <td><a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/worcester-ma-tap-water-safety-report.html" class="btn-table-guide">Read Report</a></td>
+            </tr>
+            <tr>
+              <td><strong>Florida</strong></td>
+              <td>
+                <a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/gainesville-alachua-fl-tap-water-safety-report.html" class="btn-table-guide">
+                  Gainesville &amp; Alachua, FL 7-ZIP Guide ↗
+                </a>
+                <br>
+                <a href="https://watersafecheck.com/zip/32601" target="_blank" rel="noopener" class="btn-table-check">32601</a> &bull;
+                <a href="https://watersafecheck.com/zip/32602" target="_blank" rel="noopener" class="btn-table-check">32602</a> &bull;
+                <a href="https://watersafecheck.com/zip/32606" target="_blank" rel="noopener" class="btn-table-check">32606</a> &bull;
+                <a href="https://watersafecheck.com/zip/32613" target="_blank" rel="noopener" class="btn-table-check">32613</a> &bull;
+                <a href="https://watersafecheck.com/zip/32614" target="_blank" rel="noopener" class="btn-table-check">32614</a> &bull;
+                <a href="https://watersafecheck.com/zip/32615" target="_blank" rel="noopener" class="btn-table-check">32615</a> &bull;
+                <a href="https://watersafecheck.com/zip/32653" target="_blank" rel="noopener" class="btn-table-check">32653</a>
+              </td>
+              <td>Gainesville Regional Utilities (GRU) &amp; City of Alachua<br><small style="color: var(--text-muted);">PWSID FL2010471 / FL2010014</small></td>
+              <td>Upper Floridan Aquifer (Murphree Lime Softening)</td>
+              <td><span class="badge-grade grade-b">Grade B / C (66–79)</span></td>
+              <td><a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/gainesville-alachua-fl-tap-water-safety-report.html" class="btn-table-guide">Read Report</a></td>
+            </tr>
+            <tr>
+              <td><strong>New York</strong></td>
+              <td>
+                <a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/new-york-city-tap-water-safety.html" class="btn-table-guide">
+                  New York City Tap Water Safety Guide ↗
+                </a>
+                <br>
+                <a href="https://watersafecheck.com/" target="_blank" rel="noopener" class="btn-table-check">
+                  Live NYC Inspection Data ↗
+                </a>
+              </td>
+              <td>NYC DEP Water Supply System<br><small style="color: var(--text-muted);">PWSID NY7003493</small></td>
+              <td>Catskill, Delaware &amp; Croton Watershed Reservoirs</td>
+              <td><span class="badge-grade grade-a">Grade A (92/100)</span></td>
+              <td><a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/new-york-city-tap-water-safety.html" class="btn-table-guide">Read Report</a></td>
+            </tr>
+            <tr>
+              <td><strong>New York</strong></td>
+              <td>
+                <a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/10008-new-york-tap-water-safety.html" class="btn-table-guide">
+                  New York ZIP 10008 Drinking Water Safety Audit ↗
+                </a>
+                <br>
+                <a href="https://watersafecheck.com/zip/10008" target="_blank" rel="noopener" class="btn-table-check">
+                  ZIP 10008 Wall Street / Lower Manhattan ↗
+                </a>
+              </td>
+              <td>NYC DEP (Manhattan High-Rise Distribution)<br><small style="color: var(--text-muted);">PWSID NY7003493</small></td>
+              <td>Catskill/Delaware System with UV Disinfection</td>
+              <td><span class="badge-grade grade-a">Grade A (90/100)</span></td>
+              <td><a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/10008-new-york-tap-water-safety.html" class="btn-table-guide">Read Report</a></td>
+            </tr>
+            <tr>
+              <td><strong>Arkansas</strong></td>
+              <td>
+                <a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/arkansas-ar-tap-water-safety-report.html" class="btn-table-guide">
+                  Arkansas Statewide Drinking Water Report ↗
+                </a>
+                <br>
+                <a href="https://watersafecheck.com/" target="_blank" rel="noopener" class="btn-table-check">
+                  Live Arkansas Utility Search ↗
+                </a>
+              </td>
+              <td>Central Arkansas Water &amp; Regional Districts<br><small style="color: var(--text-muted);">ADH &amp; EPA Region 6</small></td>
+              <td>Lake Winona, Lake Maumelle &amp; Alluvial Aquifers</td>
+              <td><span class="badge-grade grade-a">Grade A- (87/100)</span></td>
+              <td><a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/arkansas-ar-tap-water-safety-report.html" class="btn-table-guide">Read Report</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Regional Hub Cards Section -->
+    <section id="regional-reports" class="section-card">
+      <h2>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary);">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+          <circle cx="12" cy="10" r="3"></circle>
+        </svg>
+        Regional Water Intelligence &amp; Watershed Portfolios
+      </h2>
+      <p>
+        Dive deep into geographical watersheds, treatment plant technologies, and localized contaminant concerns by region:
+      </p>
+
+      <div class="regional-grid">
+
+        <!-- Card 1: Mid-Atlantic Cluster -->
+        <div class="regional-card">
+          <div>
+            <div class="card-region">Mid-Atlantic &bull; Maryland</div>
+            <h3>Baltimore, Annapolis &amp; Harford County</h3>
+            <p class="card-desc">
+              Comprehensive hydrogeological comparison contrasting Baltimore's surface reservoirs (Loch Raven, Prettyboy) against Annapolis' deep confined Patapsco artesian aquifers and Bel Air's Winters Run impoundment.
+            </p>
+          </div>
+          <div>
+            <div class="card-meta">
+              <strong>Key ZIPs:</strong> 21412 (Naval Academy), 21014, 21015 (Bel Air)<br>
+              <strong>Utilities:</strong> Baltimore DPW, Annapolis DPW, MD American Water
+            </div>
+            <div class="card-actions">
+              <a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/annapolis-annapolis-junction-md-tap-water-safety-report.html" class="btn-read">Annapolis Guide</a>
+              <a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/bel-air-md-tap-water-safety-report.html" class="btn-read">Bel Air Guide</a>
+              <a href="https://watersafecheck.com/city/baltimore-md" target="_blank" rel="noopener" class="btn-live">Live Check ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: New England Cluster -->
+        <div class="regional-card">
+          <div>
+            <div class="card-region">New England &bull; Massachusetts</div>
+            <h3>Worcester Municipal Water &amp; Holden Filtration</h3>
+            <p class="card-desc">
+              Investigation of Central Massachusetts' drinking water sourced from 10 surface reservoirs across 5 forested watersheds. Features on-site ozonation ($O_3$), naturally soft water (15–35 mg/L), and lead lateral abatement.
+            </p>
+          </div>
+          <div>
+            <div class="card-meta">
+              <strong>Key ZIPs:</strong> 01601, 01604, 01606, 01608, 01610<br>
+              <strong>System:</strong> Worcester DPWP (PWSID MA2348000)
+            </div>
+            <div class="card-actions">
+              <a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/worcester-ma-tap-water-safety-report.html" class="btn-read">Worcester Guide</a>
+              <a href="https://watersafecheck.com/zip/01604" target="_blank" rel="noopener" class="btn-live">ZIP 01604 ↗</a>
+              <a href="https://watersafecheck.com/zip/01608" target="_blank" rel="noopener" class="btn-live">ZIP 01608 ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Florida Karst Cluster -->
+        <div class="regional-card">
+          <div>
+            <div class="card-region">Southeast &bull; Florida</div>
+            <h3>Gainesville &amp; Alachua Floridan Aquifer</h3>
+            <p class="card-desc">
+              Groundwater evaluation of North Central Florida's karst terrain. Analyzes Gainesville Regional Utilities (GRU) Murphree lime softening plant, agricultural nitrate leaching, and disinfection byproducts across 7 ZIP codes.
+            </p>
+          </div>
+          <div>
+            <div class="card-meta">
+              <strong>Key ZIPs:</strong> 32601, 32602, 32606, 32613, 32614, 32615, 32653<br>
+              <strong>System:</strong> GRU &amp; City of Alachua Water Systems
+            </div>
+            <div class="card-actions">
+              <a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/gainesville-alachua-fl-tap-water-safety-report.html" class="btn-read">Florida Guide</a>
+              <a href="https://watersafecheck.com/zip/32601" target="_blank" rel="noopener" class="btn-live">ZIP 32601 ↗</a>
+              <a href="https://watersafecheck.com/zip/32615" target="_blank" rel="noopener" class="btn-live">ZIP 32615 ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4: New York Metropolitan -->
+        <div class="regional-card">
+          <div>
+            <div class="card-region">Northeast &bull; New York</div>
+            <h3>New York City &amp; Lower Manhattan (10008)</h3>
+            <p class="card-desc">
+              Examination of the world-famous Catskill/Delaware watershed gravity supply. Evaluates UV disinfection at the Catskill-Delaware Water Ultraviolet Disinfection Facility and high-rise roof tank maintenance.
+            </p>
+          </div>
+          <div>
+            <div class="card-meta">
+              <strong>Key Areas:</strong> 5 NYC Boroughs &amp; Wall Street 10008<br>
+              <strong>System:</strong> NYC Department of Environmental Protection
+            </div>
+            <div class="card-actions">
+              <a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/new-york-city-tap-water-safety.html" class="btn-read">NYC Guide</a>
+              <a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/10008-new-york-tap-water-safety.html" class="btn-read">ZIP 10008 Audit</a>
+              <a href="https://watersafecheck.com/zip/10008" target="_blank" rel="noopener" class="btn-live">Live 10008 ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5: South Central State Review -->
+        <div class="regional-card">
+          <div>
+            <div class="card-region">South Central &bull; Arkansas</div>
+            <h3>Arkansas Statewide Water Quality Audit</h3>
+            <p class="card-desc">
+              Statewide assessment covering surface water systems in the Ozarks and Ouachitas alongside deep alluvial groundwater in the Mississippi River delta, analyzing agricultural runoffs and rural compliance.
+            </p>
+          </div>
+          <div>
+            <div class="card-meta">
+              <strong>Oversight:</strong> Arkansas Department of Health (ADH)<br>
+              <strong>Major Utilities:</strong> Central Arkansas Water (CAW), Beaver Water District
+            </div>
+            <div class="card-actions">
+              <a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/arkansas-ar-tap-water-safety-report.html" class="btn-read">Arkansas Guide</a>
+              <a href="https://watersafecheck.com/" target="_blank" rel="noopener" class="btn-live">Live State Check ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6: National Lookup Engine -->
+        <div class="regional-card" style="background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-color: #86efac;">
+          <div>
+            <div class="card-region" style="color: #166534;">Nationwide Search &bull; 50 States</div>
+            <h3 style="color: #14532d;">Live WaterSafeCheck ZIP Search</h3>
+            <p class="card-desc" style="color: #166534;">
+              Looking for a city or ZIP code not yet profiled in our featured guide repository? Access our live national database covering every public water system in the United States.
+            </p>
+          </div>
+          <div>
+            <div class="card-meta" style="color: #166534; border-color: #bbf7d0;">
+              <strong>Coverage:</strong> 50,000+ Community Water Systems<br>
+              <strong>Metrics:</strong> Historical Violations, Hardness &amp; Filtration
+            </div>
+            <div class="card-actions">
+              <a href="https://watersafecheck.com/" target="_blank" rel="noopener" style="background: #166534; color: #ffffff; padding: 0.55rem 1.25rem; border-radius: 6px; font-weight: 700; text-decoration: none;">Launch WaterSafeCheck ↗</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Technical FAQ Section -->
+    <section class="section-card">
+      <h2>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary);">
+          <circle cx="12" cy="12" r="10"></circle>
+          <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+          <line x1="12" y1="17" x2="12.01" y2="17"></line>
+        </svg>
+        Frequently Asked Questions: EPA SDWIS &amp; Tap Water Safety
+      </h2>
+
+      <div class="faq-item">
+        <div class="faq-question">How does the EPA Safe Drinking Water Information System (SDWIS) monitor municipal water?</div>
+        <div class="faq-answer">
+          The EPA Safe Drinking Water Information System (SDWIS) is the official federal database that stores compliance monitoring records submitted by state environmental agencies and public water utilities. Under the Safe Drinking Water Act (SDWA), utilities must test finished water continuously for microbiological organisms, heavy metals, disinfectants, and organic chemicals. When a threshold is exceeded, a public violation is triggered and logged in the SDWIS repository.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">How can I check the drinking water safety of my specific US ZIP code?</div>
+        <div class="faq-answer">
+          You can look up your 5-digit ZIP code directly on <a href="https://watersafecheck.com/" target="_blank" rel="noopener" style="color: var(--primary); font-weight: 700;">WaterSafeCheck.com</a>. The platform automatically maps your postal code to your licensed municipal water purveyor, pulls historical inspection records, and provides a clear letter grade (A through F) with localized filtration guidance.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">What are the new EPA standards for PFAS "forever chemicals" in drinking water?</div>
+        <div class="faq-answer">
+          In 2024, the EPA finalized legally enforceable National Primary Drinking Water Regulations setting Maximum Contaminant Levels (MCLs) of 4.0 parts per trillion (ppt) for PFOA and PFOS individually, and a Hazard Index of 1.0 for mixtures of PFHxS, PFNA, PFBS, and GenX chemicals. Public utilities are actively upgrading filtration infrastructure to meet these limits by 2029.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">Does every home require a whole-house water filtration system?</div>
+        <div class="faq-answer">
+          No. Most municipal tap water in the United States is microbiologically safe and fully disinfected. Unless you have private well water or documented municipal failures, an under-sink Reverse Osmosis (RO) system or an NSF 53-certified activated carbon block filter at the kitchen tap provides optimal protection against residual chlorine, lead pipes, and microplastics at a fraction of the cost of whole-house systems.
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="page-footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <h4>WaterSafeCheck Hub</h4>
+        <p style="line-height: 1.6; margin-bottom: 1rem;">
+          Independent drinking water quality indices synthesizing federal EPA Safe Drinking Water Information System (SDWIS) databases, state utility Consumer Confidence Reports (CCRs), and local municipal water quality testing.
+        </p>
+        <p>
+          <a href="https://watersafecheck.com/" target="_blank" rel="noopener" style="color: #38bdf8; font-weight: 700;">Visit WaterSafeCheck.com ↗</a>
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>State &amp; City Water Reports</h4>
+        <ul>
+          <li><a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/baltimore-md-tap-water-safety-report.html">Baltimore, MD Water Report</a></li>
+          <li><a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/annapolis-annapolis-junction-md-tap-water-safety-report.html">Annapolis &amp; Annapolis Junction MD</a></li>
+          <li><a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/bel-air-md-tap-water-safety-report.html">Bel Air, Harford County MD</a></li>
+          <li><a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/worcester-ma-tap-water-safety-report.html">Worcester, MA 5-ZIP Report</a></li>
+          <li><a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/gainesville-alachua-fl-tap-water-safety-report.html">Gainesville &amp; Alachua, FL Report</a></li>
+          <li><a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/new-york-city-tap-water-safety.html">New York City Water Quality</a></li>
+          <li><a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/10008-new-york-tap-water-safety.html">New York ZIP 10008 Audit</a></li>
+          <li><a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/arkansas-ar-tap-water-safety-report.html">Arkansas State Water Report</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Authoritative Resources</h4>
+        <ul>
+          <li><a href="https://shanaschools-star.github.io/watersafecheck-epa-guide/ultimate-drinking-water-quality-guide.html">SDWA Master Quality Handbook</a></li>
+          <li><a href="https://watersafecheck.com/city/baltimore-md" target="_blank" rel="noopener">Baltimore MD Live Portal</a></li>
+          <li><a href="https://watersafecheck.com/city/annapolis-md" target="_blank" rel="noopener">Annapolis MD Live Portal</a></li>
+          <li><a href="https://watersafecheck.com/city/bel-air-md" target="_blank" rel="noopener">Bel Air MD Live Portal</a></li>
+          <li><a href="https://watersafecheck.com/zip/01604" target="_blank" rel="noopener">Worcester ZIP 01604 Portal</a></li>
+          <li><a href="https://watersafecheck.com/zip/32601" target="_blank" rel="noopener">Gainesville ZIP 32601 Portal</a></li>
+          <li><a href="https://watersafecheck.com/" target="_blank" rel="noopener">WaterSafeCheck Live ZIP Checker</a></li>
+        </ul>
+      </div>
     </div>
 
-    <h2>Understanding Municipal Water Violations</h2>
-    <p>Community Water Systems (CWS) are regularly inspected and monitored. When a local water provider fails to meet safety thresholds, the EPA logs specific violation categories:</p>
-    <ul>
-        <li><strong>Maximum Contaminant Level (MCL) Violations:</strong> Occur when detected levels of chemicals (such as nitrates, arsenic, or lead) exceed federal limits.</li>
-        <li><strong>Treatment Technique (TT) Violations:</strong> Result from insufficient water disinfection, filtration failure, or poor corrosion control.</li>
-        <li><strong>Monitoring and Reporting (MR) Violations:</strong> Triggered when a municipal utility fails to test water samples or submit required compliance data on schedule.</li>
-    </ul>
-
-    <h2>How to Verify Your Drinking Water by ZIP Code</h2>
-    <p>Rather than reading dense government spreadsheets or waiting for annual Consumer Confidence Reports (CCR), homeowners and renters can easily <a href="https://watersafecheck.com/" target="_blank">check your municipal tap water safety on WaterSafeCheck</a> by simply entering their 5-digit US ZIP code.</p>
-
-    <p>The online lookup delivers critical insights including:</p>
-    <ol>
-        <li>Direct identification of your local municipal water supplier.</li>
-        <li>Comprehensive safety grades derived from historical EPA inspection data.</li>
-        <li>Actionable guidance on whether your household needs a basic carbon filter or a certified reverse osmosis (RO) system.</li>
-    </ol>
-
-    <h2>Do You Need an Expensive Whole-House Filtration System?</h2>
-    <p>Many consumers spend thousands of dollars on complex water treatment setups due to marketing hype. In reality, testing and compliance data reveal that many municipal supplies only require simple point-of-use filtration for taste and chlorine reduction.</p>
-
-    <p>For instant utility compliance ratings and drinking water analysis, visit <a href="https://watersafecheck.com/" target="_blank">WaterSafeCheck.com</a>.</p>
+    <div class="footer-bottom">
+      <p>&copy; 2026 WaterSafeCheck Research &bull; Open-Access EPA SDWIS Drinking Water Compliance Repository. All data verified against public regulatory records.</p>
+    </div>
+  </footer>
 
 </body>
 </html>
